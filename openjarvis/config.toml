@@ -1,0 +1,14 @@
+# OpenJarvis config — copy to ~/.openjarvis/config.toml (or merge into it).
+# ElevenLabs API key is NOT stored here: export ELEVENLABS_API_KEY in the
+# environment of the OpenJarvis process (or Settings -> API Keys in the GUI).
+
+[speech]
+tts_backend = "elevenlabs"
+voice_id = "ibbx9zDYGvLgtYzRbqqG"   # Bunty – Smart Friendly Assistant (Hinglish)
+voice_speed = 1.0                   # ElevenLabs clamps to 0.7–1.2
+
+# The morning digest has its own TTS settings (default backend: cartesia),
+# so it must be pointed at ElevenLabs separately.
+[digest]
+tts_backend = "elevenlabs"
+voice_id = "ibbx9zDYGvLgtYzRbqqG"
